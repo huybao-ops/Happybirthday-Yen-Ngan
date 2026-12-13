@@ -1,6 +1,7 @@
 
 // MỞ ĐẦU
 function start(){
+  playBirthdayMusic();
     document.getElementById("intro").classList.add("hide");
     fireworks();
     confetti();
@@ -36,7 +37,6 @@ setInterval(flower,650);
 
 // HỘP QUÀ
 function openGift(){
-  music();
     document.getElementById("gift").innerHTML="💝";
     document.getElementById("giftText").style.display="block";
     fireworks();
