@@ -43,12 +43,27 @@ function openGift(){
     confetti();
 }
 
-// MỞ THƯ
-function openLetter(){
-    let l=document.getElementById("letter");
-    l.style.display="block";
-    l.scrollIntoView({behavior:"smooth",block:"center"});
+
+// MỞ THƯ GIẤY
+function openLetter() {
+    const letter = document.getElementById("letter");
+
+    letter.style.display = "block";
+    letter.classList.remove("letterClose");
+
+    // Khóa cuộn trang khi thư mở
+    document.body.style.overflow = "hidden";
+
     fireworks();
+    confetti();
+}
+
+// ĐÓNG THƯ
+function closeLetter() {
+    const letter = document.getElementById("letter");
+
+    letter.style.display = "none";
+    document.body.style.overflow = "auto";
 }
 
 // PHÁO HOA
